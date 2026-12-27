@@ -358,8 +358,8 @@ function person(id){
 const LEVELS=[
  {n:'往上走',d:'最多 3 位',cap:3,first:2,floors:8,stops:6,dir:'up',show:1,change:0,same:0,empty:0},
  {n:'上上下下',d:'最多 4 位',cap:4,first:3,floors:8,stops:8,dir:'both',show:1,change:0,same:1,empty:1},
- {n:'臨時改樓層',d:'樓層燈關掉',cap:4,first:3,floors:8,stops:8,dir:'both',show:0,change:1,same:1,empty:1}];
-const NOTES=['電梯只往上走。每次開門都有新乘客進電梯，記得更新腦中的名單。','電梯會往上也會往下，有時同一層樓有好幾位出電梯，有時沒有人出電梯。','乘客可能臨時改樓層，要記最新的！樓層燈會關掉，請數一數經過幾層樓。'];
+ {n:'臨時改樓層',d:'最多 5 位',cap:5,first:4,floors:8,stops:8,dir:'both',show:1,change:1,same:1,empty:1}];
+const NOTES=['電梯只往上走。每次開門都有新乘客進電梯，記得更新腦中的名單。','電梯會往上也會往下，有時同一層樓有好幾位出電梯，有時沒有人出電梯。','乘客可能臨時改樓層，要記最新的！電梯裡的人也變多了，最多 5 位。'];
 const SHOP=['','服務台','化妝品','女裝部','男裝部','童裝部','玩具部','家電部','美食街','書店','電影院','溜冰場','空中花園'];
 const D={cap:4,floors:8,stops:8,dir:'both',show:1,change:0,same:1,empty:1,keep:0,speed:1,timer:0,play:'num',auto:0,think:10,names:1,sound:1,voice:0};
 const G=[
